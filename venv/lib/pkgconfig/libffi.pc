@@ -1,0 +1,11 @@
+prefix=/Users/deepaksahoo/Desktop/Udemy Final/MachineLearning/venv
+exec_prefix=${prefix}
+libdir=${exec_prefix}/lib
+toolexeclibdir=${libdir}
+includedir=/Users/deepaksahoo/Desktop/Udemy Final/MachineLearning/venv/include
+
+Name: libffi
+Description: Library supporting Foreign Function Interfaces
+Version: 3.4.8
+Libs: -L${toolexeclibdir} -lffi
+Cflags: -I${includedir}
